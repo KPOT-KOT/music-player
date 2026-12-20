@@ -7,5 +7,5 @@ and add config.json that looks like this:
   "musicDirs": "<dir1>, <dir2>, <dir3>",
   "allowedExtensions": ".mp3, .m4a, .aac, .wav, .flac, .ogg"
 }
-```json
+```
 
