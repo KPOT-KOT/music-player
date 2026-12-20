@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+
+# Local environment & config overrides (optional)
+.env
+config.json
+package-lock.json
+
+# Logs and OS metadata
+npm-debug.log*
+.DS_Store
+Thumbs.db
